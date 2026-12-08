@@ -10118,7 +10118,7 @@ _DATA_8BBA_:
 ; 1st entry of Pointer Table from 8BA0 (indexed by _RAM_DE03_)
 ; Data from 8BFA to 9024 (1067 bytes)
 _DATA_8BFA_:
-.incbin "Sonic_2_Auto_Demo_Prototype_(1991-12-05)_Tmr_Sega_CB06_FFFF_v0.00_(JUE)_(!)_(Orengefox)_DATA_8BFA_.inc"
+.incbin "DATA_8BFA_.inc"
 
 ; 1st entry of Pointer Table from 8BBA (indexed by _RAM_DE03_)
 ; Data from 9025 to 902A (6 bytes)
