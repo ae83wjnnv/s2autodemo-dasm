@@ -5750,7 +5750,7 @@ _DATA_375F_:
 ; 2nd entry of Pointer Table from 375F (indexed by _RAM_D500_)
 ; Data from 37BF to 3C9B (1245 bytes)
 _DATA_37BF_:
-.incbin "Sonic_2_Auto_Demo_Prototype_(1991-12-05)_Tmr_Sega_CB06_FFFF_v0.00_(JUE)_(!)_(Orengefox)_DATA_37BF_.inc"
+.incbin "DATA_37BF_.inc"
 
 ; 3rd entry of Pointer Table from 375F (indexed by _RAM_D500_)
 ; Data from 3C9C to 3CB9 (30 bytes)
@@ -10700,7 +10700,7 @@ _DATA_B6FF_:
 .ORG $0000
 
 ; Data from 1C000 to 1FFFF (16384 bytes)
-.incbin "Sonic_2_Auto_Demo_Prototype_(1991-12-05)_Tmr_Sega_CB06_FFFF_v0.00_(JUE)_(!)_(Orengefox)_DATA_1C000_.inc"
+.incbin "DATA_1C000_.inc"
 
 .BANK 8
 .ORG $0000
