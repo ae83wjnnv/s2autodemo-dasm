@@ -5750,7 +5750,7 @@ _DATA_375F_:
 ; 2nd entry of Pointer Table from 375F (indexed by _RAM_D500_)
 ; Data from 37BF to 3C9B (1245 bytes)
 _DATA_37BF_:
-.incbin "inc\DATA_37BF_.inc"
+.incbin "inc/DATA_37BF_.inc"
 
 ; 3rd entry of Pointer Table from 375F (indexed by _RAM_D500_)
 ; Data from 3C9C to 3CB9 (30 bytes)
@@ -10118,7 +10118,7 @@ _DATA_8BBA_:
 ; 1st entry of Pointer Table from 8BA0 (indexed by _RAM_DE03_)
 ; Data from 8BFA to 9024 (1067 bytes)
 _DATA_8BFA_:
-.incbin "inc\DATA_8BFA_.inc"
+.incbin "inc/DATA_8BFA_.inc"
 
 ; 1st entry of Pointer Table from 8BBA (indexed by _RAM_DE03_)
 ; Data from 9025 to 902A (6 bytes)
@@ -10682,80 +10682,80 @@ _DATA_B6FF_:
 .ORG $0000
 
 ; Data from 10000 to 13FFF (16384 bytes)
-.incbin "inc\DATA_10000_.inc"
+.incbin "inc/DATA_10000_.inc"
 
 .BANK 5
 .ORG $0000
 
 ; Data from 14000 to 17FFF (16384 bytes)
-.incbin "inc\DATA_14000_.inc"
+.incbin "inc/DATA_14000_.inc"
 
 .BANK 6
 .ORG $0000
 
 ; Data from 18000 to 1BFFF (16384 bytes)
-.incbin "inc\DATA_18000_.inc"
+.incbin "inc/DATA_18000_.inc"
 
 .BANK 7
 .ORG $0000
 
 ; Data from 1C000 to 1FFFF (16384 bytes)
-.incbin "inc\DATA_1C000_.inc"
+.incbin "inc/DATA_1C000_.inc"
 
 .BANK 8
 .ORG $0000
 
 ; Data from 20000 to 2274F (10064 bytes)
-.incbin "inc\DATA_20000_.inc"
+.incbin "inc/DATA_20000_.inc"
 
 ; Data from 22750 to 23FFF (6320 bytes)
 _DATA_22750_:
-.incbin "inc\DATA_22750_.inc"
+.incbin "inc/DATA_22750_.inc"
 
 .BANK 9
 .ORG $0000
 
 ; Data from 24000 to 27FFF (16384 bytes)
 _DATA_24000_:
-.incbin "inc\DATA_24000_.inc"
+.incbin "inc/DATA_24000_.inc"
 
 .BANK 10
 .ORG $0000
 
 ; Data from 28000 to 28E9F (3744 bytes)
-.incbin "inc\DATA_28000_.inc"
+.incbin "inc/DATA_28000_.inc"
 
 ; Data from 28EA0 to 2BFFF (12640 bytes)
 _DATA_28EA0_:
-.incbin "inc\DATA_28EA0_.inc"
+.incbin "inc/DATA_28EA0_.inc"
 
 .BANK 11
 .ORG $0000
 
 ; Data from 2C000 to 2FFFF (16384 bytes)
-.incbin "inc\DATA_2C000_.inc"
+.incbin "inc/DATA_2C000_.inc"
 
 .BANK 12
 .ORG $0000
 
 ; Data from 30000 to 33FFF (16384 bytes)
-.incbin "inc\DATA_30000_.inc"
+.incbin "inc/DATA_30000_.inc"
 
 .BANK 13
 .ORG $0000
 
 ; Data from 34000 to 37FFF (16384 bytes)
-.incbin "inc\DATA_34000_.inc"
+.incbin "inc/DATA_34000_.inc"
 
 .BANK 14
 .ORG $0000
 
 ; Data from 38000 to 3BFFF (16384 bytes)
-.incbin "inc\DATA_38000_.inc"
+.incbin "inc/DATA_38000_.inc"
 
 .BANK 15
 .ORG $0000
 
 ; Data from 3C000 to 3FFFF (16384 bytes)
-.incbin "inc\DATA_3C000_.inc"
+.incbin "inc/DATA_3C000_.inc"
 
